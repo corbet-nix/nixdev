@@ -364,7 +364,7 @@ catalogue:
 
 ## Related repositories
 
-- [nixk3s](https://github.com/corbet-nix/nixk3s-corbet-ch) provides the app grammar and the
+- [nixk3s](https://github.com/corbet-nix/nixk3s) provides the app grammar and the
   consumer-module factory used by the cluster plane; it is a flake input.
 - [nixidy](https://github.com/arnarg/nixidy) is the renderer the cluster module defines into; it is
   a flake input used by the checks.
