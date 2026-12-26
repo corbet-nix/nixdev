@@ -48,7 +48,7 @@
       # the check.
       supportedSystems = [ "x86_64-linux" ];
       forAllSystems = lib.genAttrs supportedSystems;
-      pkgsFor = system: import nixpkgs { inherit system; };
+      pkgsFor = system: nixpkgs.legacyPackages.${system};
     in
     {
       # Platform-neutral policy: the options and the resolved selection. Import this directly if you
